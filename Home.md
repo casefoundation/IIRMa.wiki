@@ -2,6 +2,7 @@
 
 1. [Overview](Overview)
 1. [Setup](Setup)
+1. [Deployment](Deployment)
 1. Platform in Detail
    1. Back End
       1. [Data Flow](Back-End-Data-Flow)
