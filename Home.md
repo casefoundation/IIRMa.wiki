@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. Quick Setup
+1. [Setup](Setup)
 1. Platform Overview
 1. Back End
    1. [Data Flow](Back-End-Data-Flow)
