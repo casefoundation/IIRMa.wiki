@@ -1,0 +1,1 @@
+![Networkmap api to frontend](https://dl.dropbox.com/s/gpwczj7u3xxbdev/networkmap-api-to-frontend.png?dl=0)
