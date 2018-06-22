@@ -1,17 +1,99 @@
-1. [Theme Setup](#theme-setup)
-1. [Data Source Setup](#data-source-setup)
-1. [Deployment](#deployment)
+# Requirements
 
-## Theme Setup
+To setup the Network Map on a local machine, you will need the following installed on your system:
 
-The front end of the map is implmeneted as a WordPress theme. To modify the color scheme, fonts, or other visual elemtns of the map, fork the [theme repository]() and make the necessary changes there.
+* [Docker Community Edition](https://www.docker.com/community-edition#/download)
+* [Git](https://git-scm.com/)
 
-## Data Source Setup
+## Setup
 
-The map can accept data from any or all of the following sources:
+### Step 1
 
-1. ImpactSpace
-2. Crunchbase
-3. CSV file
+Open a Terminal window, and run the following:
 
-## Deployment
+```bash
+# git clone git@github.com:casefoundation/NetworkMap.git
+# cd NetworkMap
+# make local_step_1
+```
+### Step 2
+
+This checks out the map code, builds the basic components and starts up the Neo4j database. Now open [http://localhost:7474/](http://localhost:7474) and log into Neo4j with the default username and password neo4j/neo4j. The next screen will ask you to set a new password. Set any password here, but make sure to remember it for the next step.
+
+### Step 3
+
+In the `env` folder in the NetworkMap project, create a file named `laravel.secret.env`. In this file, you must specify private parameters that are specific to you:
+
+```env
+APP_KEY=<Any string>
+CRUNCHBASE_KEY=<Optional>
+IMPACTSPACE_KEY=<Optional>
+MAIL_DRIVER=smtp
+MAIL_ENCRYPTION=<tls or other>
+MAIL_FROM=<Preferred sender address>
+MAIL_HOST=<Mail server such as Amazon's SES>
+MAIL_PASSWORD=<Mail server password>
+MAIL_PORT=<Mail server port>
+MAIL_USERNAME=<Mail server username>
+DB_PASSWORD=<Any password, but it should match the MYSQL_PASSWORD password set later in mysql.secret.env>
+NEO4J_PASSWORD=<The password just set during the Neo4j account setup>
+DEFAULT_API_PASSWORD=<Any password, but should match the NETWORKMAP_API_PASS set later in wordpress.secret.ent>
+DEFAULT_ADMIN_PASSWORD=<Any password>
+```
+
+Next, create another file in `env` named `mysql.secret.env` and specify the following:
+
+```env
+MYSQL_ROOT_PASSWORD=<Any password>
+MYSQL_PASSWORD=<Should match DB_PASSWORD set previously in laravel.secret.env>
+```
+
+### Step 4
+
+Now, run the following in a Terminal window in the `NetworkMap` folder:
+
+```bash
+# make local_step_4
+```
+
+This starts up Redis, MySQL, and the Laravel back-end instance. With the back end of the application fully up and running, you must now run some commands to seed the Laravel database.
+
+### Step 5
+
+To seed the Laravel database, run the following in a Terminal window in the `NetworkMap` folder:
+
+```bash
+# docker exec -it networkmap_networkmap-frontend_1 bash
+```
+
+Docker will now load you into a BASH shell inside the running Docker container. In that environment, run the following:
+
+```bash
+# php artisan migrate
+# php artisan migrate --seed
+```
+
+### Step 6
+
+Open a browser window with the URL: [http://localhost:8080/admin](http://localhost:8080/admin) and log in with the username admin@domain.com and the password set for DEFAULT_ADMIN_PASSWORD. This step verifies that the back-end is fully functional.
+
+### Step 7
+
+To setup the front-end, create a file in the `env` folder named `wordpress.secret.env` with the following contents:
+
+```bash
+WORDPRESS_DATABASE_PASSWORD=<Should match MYSQL_PASSWORD set in mysql.secret.env>
+NETWORKMAP_API_PASS=<Should match DEFAULT_API_PASSWORD set in laravel.secret.env>
+```
+
+### Step 8
+
+Now it is time to bring WordPress online. To do that, run the following in a Terminal window in the `NetworkMap` folder:
+
+```bash
+# make local_step_8
+```
+
+### Step 9
+
+With the full stack fully functioning, it is now time to setup WordPress. To do that, open a browser window the the URL [http://localhost](http://localhost) and follow the standard WordPress setup steps. Once WordPress is installed, activate the Network Map theme.
