@@ -4,12 +4,13 @@ The original instance of the Network Map runs on Amazon Web Service's Elastic Co
 * MySQL
 * Neo4j
 * Redis
+* SMTP Email
 
 The following are instructions for preparing the codebase to be run in a containerized environment like AWS's ECS:
 
 # Backend
 
-Building the backend is straightforward. From within the project folder in a Terminal window, run:
+From within the project folder in a Terminal window, run:
 
 ```bash
 # make build_backend
@@ -24,45 +25,44 @@ The Docker image supports the following environment variables:
 * **API_PREFIX**: Always set this to `api`. (Required)
 * **APP_DEBUG**: Set to `true` to see additional debug messages from Laravel. Set to `false` normally. (Required)
 * **APP_ENV**: Set to `production`. (Required)
+* **APP_KEY**: Set this to a random string
 * **APP_LOG**: Set to `errorlog`. (Required)
 * **APP_LOG_LEVEL**: Set to `error`. (Required)
+* **APP_URL**: Set to the fully-qualified URL that the Laravel app will be accessible on.
 * **BROADCAST_DRIVER**: Set to `log`. (Required)
 * **CACHE_DRIVER**: Set to `file`. (Required)
-
+* **CRUNCHBASE_KEY**: Set this to the key provided by Crunchbase. (Only applicable if using Crunchbase data.)
 * **DB_CONNECTION**: Set to `mysql`. (Required)
 * **DB_PORT**: Set to the port your MySQL instance is listening on. Usually 3306. (Required)
 * **DB_DATABASE**: Set to the database name of your MySQL instance. (Required)
 * **DB_USERNAME**: Set to the username of your MySQL instance. (Required)
 * **DB_HOST**: Set to the hostname of your MySQL instance. (Required)
-
-* **NEO4J_HOST**: Set to the hostname of your Neo4j instance. (Required)
-* **NEO4J_USERNAME**: Set to the username of your Neo4j instance. (Required)
-* **QUEUE_DRIVER**: Set to `sync`. (Required)
-
-* **REDIS_PORT**: Set to the port your Redis instance is listening on. Usually 6379. (Required)
-* **REDIS_HOST**: Set to the hostname of your Redis instance. (Required)
-
-* **SESSION_DRIVER**: Set to `file`. (Required)
-
-* **APP_URL**: Set to the fully-qualified URL that the Laravel app will be accessible on.
-
-
+* **DB_PASSWORD**: Set to the password of your MySQL instance. (Required)
 * **DEFAULT_ADMIN_EMAIL**: Set to the password you'd like to use for the admin interface. You may change this later using the Laravel admin interface.
 * **DEFAULT_API_EMAIL**: Set to the password you'd like to use for the api interface. You may change this later using the Laravel admin interface.
-
-* **APP_KEY**: Set this to a random string
-
-* **CRUNCHBASE_KEY**: Set this to the key provided by Crunchbase. (Only applicable if using Crunchbase data.)
 * **IMPACTSPACE_KEY**: Set this to the key provided by Impactspace. (Only applicable if using Impactspace data.)
+* **MAIL_DRIVER**: Set this to the type of mail server being used. Usually `smtp`. (Required)
+* **MAIL_ENCRYPTION**: Set this to the type of encryption used, if any. Usually `tls`. (Required)
+* **MAIL_FROM**: Set this to the sender email address. (Required)
+* **MAIL_HOST**: Set this to the hostname of the email server. (Required)
+* **MAIL_PASSWORD**: Set this to the password for the email account on the server. (Required)
+* **MAIL_PORT**: Set this to the port the mail server is listening on. (Required)
+* **MAIL_USERNAME**: Set this to the username for the email account on the server. (Required)
+* **NEO4J_HOST**: Set to the hostname of your Neo4j instance. (Required)
+* **NEO4J_USERNAME**: Set to the username of your Neo4j instance. (Required)
+* **NEO4J_PASSWORD**: Set to the password of your Neo4j instance. (Required)
+* **QUEUE_DRIVER**: Set to `sync`. (Required)
+* **REDIS_PORT**: Set to the port your Redis instance is listening on. Usually 6379. (Required)
+* **REDIS_HOST**: Set to the hostname of your Redis instance. (Required)
+* **SESSION_DRIVER**: Set to `file`. (Required)
 
-* **MAIL_DRIVER**: smtp
-* **MAIL_ENCRYPTION**: tls
-* **MAIL_FROM**: admin@networmap.com
-* **MAIL_HOST**: 
-* **MAIL_PASSWORD**: 
-* **MAIL_PORT**: 25
-* **MAIL_USERNAME**: 
-* **DB_PASSWORD**: 
-* **NEO4J_PASSWORD**: 
-* **DEFAULT_API_PASSWORD**: 
-* **DEFAULT_ADMIN_PASSWORD**: 
+
+
+
+
+
+
+
+
+
+
