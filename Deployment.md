@@ -18,7 +18,7 @@ From within the project folder in a Terminal window, run:
 
 This builds a Docker image tagged _networkmap-backend_. You may push that to the container repository of your choice for hosting. 
 
-## Environment Variables
+## Backend Environment Variables
 
 The Docker image supports the following environment variables:
 
@@ -56,13 +56,12 @@ The Docker image supports the following environment variables:
 * **REDIS_HOST**: Set to the hostname of your Redis instance. (Required)
 * **SESSION_DRIVER**: Set to `file`. (Required)
 
+# Frontend
 
+By default, the NetworkMap links to the 
 
+From within the project folder in a Terminal window, run:
 
-
-
-
-
-
-
-
+```bash
+# make build_backend
+```
