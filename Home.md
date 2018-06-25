@@ -25,3 +25,5 @@ We're excited to be bringing the power of the Network Map to everyone by open so
 
 The Network Map project consists of two distinct parts: the backend system, powered by the Laravel framework, collects impact investment information from various data sources and merges those datasets into one schema stored in a Neo4j database, and the frontend system, which is a WordPress theme that houses the visualization. The visualization itself runs in React and uses Sigma.js to render the many thousand nodes shown in the original Network Map. 
 
+Included in this wiki are articles that detail how the Network Map functions, how to set up a local copy of the code, and suggestions for how to set up a production system.
+
