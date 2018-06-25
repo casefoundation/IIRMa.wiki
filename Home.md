@@ -1,7 +1,7 @@
 # Table of Contents
 
 1. [About](#about)
-1. [Technical Overview](#technial-overview)
+1. [Technical Overview](#technical-overview)
 1. [Setup](Setup)
 1. [Deployment](Deployment)
 1. Platform in Detail
