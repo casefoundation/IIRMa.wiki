@@ -98,6 +98,10 @@ Now it is time to bring WordPress online. To do that, run the following in a Ter
 
 With the full stack fully functioning, it is now time to setup WordPress. To do that, open a browser window the the URL [http://localhost](http://localhost) and follow the standard WordPress setup steps. Once WordPress is installed, activate the Network Map theme.
 
+### Step 10
+
+Lastly, to launch visualization, create a new page named "Explore". WordPress will automatically render the visualization on this page.
+
 ## Testing the Install
 
 To test the install, go to the API admin interface [http://localhost:8080/admin](http://localhost:8080/admin) and use the CSV uploader to upload [these test CSVs](https://github.com/casefoundation/NetworkMap/tree/master/sample_data). After the CSV is loaded, go to [http://localhost/explore](http://localhost/explore) to view the visualization.
