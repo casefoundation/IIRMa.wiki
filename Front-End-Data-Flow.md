@@ -1,1 +1,1 @@
-![Networkmap api to frontend](https://raw.githubusercontent.com/casefoundation/NetworkMap/master/doc/frontend.png?token=AAK8i_1i2WAYocKxk11UovX46Ht5koWNks5bOiHKwA%3D%3D)
+![Networkmap api to frontend](https://github.com/casefoundation/NetworkMap/blob/master/doc/frontend.png)
