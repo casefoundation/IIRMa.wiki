@@ -75,7 +75,7 @@ Docker will now load you into a BASH shell inside the running Docker container. 
 
 ### Step 6
 
-Open a browser window with the URL: [http://localhost:8080/admin](http://localhost:8080/admin) and log in with the username admin@domain.com and the password set for DEFAULT_ADMIN_PASSWORD. This step verifies that the back-end is fully functional.
+Open a browser window with the URL: [http://localhost:8080](http://localhost:8080) and log in with the username admin@domain.com and the password set for DEFAULT_ADMIN_PASSWORD. This step verifies that the back-end is fully functional.
 
 ### Step 7
 
