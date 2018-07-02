@@ -5,7 +5,7 @@
 1. Getting Started
    1. [Setup](Setup)
    1. [Deployment](Deployment)
-1. Platform in Detail
+1. Technical Details
    1. Back End
       1. [Data Flow](Back-End-Data-Flow)
       1. [Database Schemas](Schemas)
