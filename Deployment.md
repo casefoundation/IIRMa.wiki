@@ -38,8 +38,10 @@ The Docker image supports the following environment variables:
 * **DB_USERNAME**: Set to the username of your MySQL instance. (Required)
 * **DB_HOST**: Set to the hostname of your MySQL instance. (Required)
 * **DB_PASSWORD**: Set to the password of your MySQL instance. (Required)
-* **DEFAULT_ADMIN_EMAIL**: Set to the password you'd like to use for the admin interface. You may change this later using the Laravel admin interface.
-* **DEFAULT_API_EMAIL**: Set to the password you'd like to use for the api interface. You may change this later using the Laravel admin interface.
+* **DEFAULT_ADMIN_EMAIL**: Set to the email/username you'd like to use for the admin interface.
+* **DEFAULT_ADMIN_PASSWORD**: Set to the password you'd like to use for the admin interface. You may change this later using the Laravel admin interface.
+* **DEFAULT_API_EMAIL**: Set to the email/username you'd like to use for the api access.
+* **DEFAULT_API_PASSWORD**: Set to the password you'd like to use for the api access. You may change this later using the Laravel admin interface.
 * **IMPACTSPACE_KEY**: Set this to the key provided by Impactspace. (Only applicable if using Impactspace data.)
 * **MAIL_DRIVER**: Set this to the type of mail server being used. Usually `smtp`. (Required)
 * **MAIL_ENCRYPTION**: Set this to the type of encryption used, if any. Usually `tls`. (Required)
@@ -58,10 +60,31 @@ The Docker image supports the following environment variables:
 
 # Frontend
 
-By default, the NetworkMap links to the 
+By default, the `docker-compose.yml` file loads the WordPress theme as a volume for development purposes, but in production, the theme should be included in the image. To do that, open the file `frontend/Dockerfile` and uncomment line 54, so that it looks like this:
 
-From within the project folder in a Terminal window, run:
+```Dockerfile
+COPY theme /var/www/wordpress/wp-content/themes/networkmap
+```
+
+Then, from within the project folder in a Terminal window, run:
 
 ```bash
-# make build_backend
+# make build_frontend
 ```
+
+This builds a Docker image tagged _networkmap-frontend_. You may push that to the container repository of your choice for hosting. 
+
+## Backend Environment Variables
+
+* **WORDPRESS_DATABASE**: Set to the database name of your MySQL instance. (Required)
+* **WORDPRESS_DATABASE_USER**: Set to the username of your MySQL instance. (Required)
+* **WORDPRESS_DATABASE_HOST**: Set to the hostname of your MySQL instance. (Required)
+* **WORDPRESS_DATABASE_PASSWORD**: Set to the password of your MySQL instance. (Required)
+* **NETWORKMAP_API_USER**: Set to the value specified in DEFAULT_API_EMAIL
+* **NETWORKMAP_API_PASS**: Set to the value specified in DEFAULT_API_PASSWORD
+* **NETWORKMAP_API_ENDPOINT**: Set to the hostname of the Backend
+* **NETWORKMAP_API_VERSION**: Always set to `v1`
+
+# Production Deployment
+
+With the two images built, _networkmap-backend_ and _networkmap-frontend_, you may configure a production hosting environment modeled after the test one specified in the `docker-compose.yml` file of this repository.
