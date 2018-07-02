@@ -22,7 +22,7 @@ We're excited to be bringing the power of the Network Map to everyone by open so
 
 # Technical Overview
 
-![Network Map Logical Diagram](https://raw.githubusercontent.com/casefoundation/NetworkMap/master/doc/overview.png?token=AAK8i3SqeCrmFQW2e_B-rI5jzapQpEX_ks5bOh7RwA%3D%3D)
+![Network Map Logical Diagram](https://github.com/casefoundation/NetworkMap/blob/master/doc/overview.png)
 
 The Network Map project consists of two distinct parts: 
 
