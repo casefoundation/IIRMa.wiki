@@ -16,9 +16,9 @@ The \*Relationship Visualization consists of two main features:
     simple analysis on an aggregated view of characteristics of the data
     set, for example:
 
-    e.  The prevalence of social, environmental and operational impact
+    a.  The prevalence of social, environmental and operational impact
         objectives among investors and entrepreneurs;
 
-    f.  The different geographic focal points of impact; and
+    b.  The different geographic focal points of impact; and
 
-    g.  The rate of reporting along each datapoint, among others.
+    c.  The rate of reporting along each datapoint, among others.
