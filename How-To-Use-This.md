@@ -59,22 +59,13 @@ the \*Relationship Map Visualization open source code:
     through the GIIN's website: [Social Impact
     Objectives](https://iris.thegiin.org/metric/4.0/OD6247), [Environmental
     Impact Objectives](https://iris.thegiin.org/metric/4.0/OD4108) and
-     [Operational Impact](https://iris.thegiin.org/metrics).
+     [Operational Impact](https://iris.thegiin.org/metrics). In order to capture a more robust range of social impact activity identified as valuable by experts, you will find the following amendments and additions to the Social Impact Objectives:
 
-> In order to capture a more robust range of social impact activity
-> identified as valuable by experts, you will find the following
-> amendments and additions to the Social Impact Objectives:
+    -   We amended "Equality and empowerment" to include "minorities/previously excluded populations"
 
--   We amended "Equality and empowerment" to include
-    "minorities/previously excluded populations"
+    -   We added "Women and girls" to the Social Impact Objectives list
 
--   We added "Women and girls" to the Social Impact Objectives list
-
--   We added "Low income country" to the Social Impact Objectives --
-    this qualification is determined by the geographic impact focus of a
-    company or investor, and will only be applied for those entries that
-    have indicated an impact geography within the countries identified
-    by the World Bank as "low income."
+    -   We added "Low income country" to the Social Impact Objectives -- this qualification is determined by the geographic impact focus of a company or investor, and will only be applied for those entries that have indicated an impact geography within the countries identified by the World Bank as "low income."
 
 -   Industry: To highlight the diverse makeup of social enterprises, we
     have included a "traditional" menu of corporate industry categories.
