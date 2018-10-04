@@ -1,9 +1,11 @@
 # Table of Contents
 
 1. [About](#about)
-1. [Technical Overview](#technical-overview)
-1. How to Use This (Non-technical)
+1. [How to Use This (Non-technical)](How-To-Use-This)
+   1. [Relationship Visualization](Relationship-Visualization)
+   1. 
 1. Technical Details
+   1. [Overview](Technical-Overview)
    1. Getting Started
       1. [Setup](Setup)
       1. [Deployment](Deployment)
@@ -42,3 +44,12 @@ source \*Relationship Map Visualization, users can
 -   update the code with new functions, filters, and visualization
     features; or
 -   even apply the code for a purpose outside of Impact Investing.
+
+We are appreciative of the resources and expertise provided by our
+advisors. We utilized elements of the [CASE Smart Impact Capital, Impact
+Capital 101: Supply and Demand
+diagram](https://casesmartimpact.com/capital/check-out-smart-impact-capital/) to
+help illustrate the flow of capital between the supply and demand side
+actors. Check out the
+full [video](https://casesmartimpact.com/capital/check-out-smart-impact-capital/) to
+learn more on capital flows within Impact Investing.
