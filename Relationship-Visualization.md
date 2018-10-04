@@ -1,4 +1,4 @@
-Once a users' dataset has been integrated (link to the direction on API
+Once a user'a dataset has been integrated (link to the direction on API
 integration & CSV upload), the \*Relationship Visualization will display
 the ecosystem of relationships between two organizations (here Investors
 and Companies), and their transactional connections (here investments).
