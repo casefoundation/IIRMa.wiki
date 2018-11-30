@@ -1,6 +1,6 @@
 The Investment Visualization Toolkit consists of two main features: 
 
-1)  1)	A data visualization focused on the presence of investment rounds raised by companies, including the following details:
+1)  A data visualization focused on the presence of investment rounds raised by companies, including the following details:
 
     a.  The total dollar amount raised in each round
 
@@ -11,7 +11,7 @@ The Investment Visualization Toolkit consists of two main features:
     d.  The social, environmental, operational and geographic impact
         sought by the companies and investors
 
-2)  2)	A series of insights displayed through charts and graphs doing simple analysis on an aggregated view of characteristics of the data set, for example:
+2)  A series of insights displayed through charts and graphs doing simple analysis on an aggregated view of characteristics of the data set, for example:
 
     a.  The prevalence of social, environmental and operational impact
         objectives among investors and entrepreneurs;
@@ -22,7 +22,7 @@ The Investment Visualization Toolkit consists of two main features:
 
 ## Relationship Visualization
 
-Once a users’ dataset has been integrated (link to the direction on API integration & CSV upload), the *Relationship Visualization will display the ecosystem of relationships between two organizations (here Investors and Companies), and their transactional connections (here investments). Users can customize their search by selecting from various filters. The visualization is designed to centralize filters around one organization type at a time. Users can toggle between these two organizations to center their search around Investor or Company. Users also have the option to see the filtered data in a list view.
+Once a users’ dataset has been integrated (link to the direction on API integration & CSV upload), the Investment Visualization Toolkit will display the ecosystem of relationships between two organizations (here Investors and Companies), and their transactional connections (here investments). Users can customize their search by selecting from various filters. The visualization is designed to centralize filters around one organization type at a time. Users can toggle between these two organizations to center their search around Investor or Company. Users also have the option to see the filtered data in a list view.
 
 ## Data Insights
 
