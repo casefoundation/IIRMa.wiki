@@ -1,6 +1,6 @@
 # Requirements
 
-To setup the Network Map on a local machine, you will need the following installed on your system:
+To setup IIRMa on a local machine, you will need the following installed on your system:
 
 * [Docker Community Edition](https://www.docker.com/community-edition#/download)
 * [Git](https://git-scm.com/)
@@ -12,7 +12,7 @@ To setup the Network Map on a local machine, you will need the following install
 Open a Terminal window, and run the following:
 
 ```bash
-# git clone git@github.com:casefoundation/NetworkMap.git
+# git clone -r git@github.com:casefoundation/IIRMa.git
 # cd NetworkMap
 # make local_step_1
 ```
@@ -22,7 +22,7 @@ This checks out the map code, builds the basic components and starts up the Neo4
 
 ### Step 3
 
-In the `env` folder in the NetworkMap project, create a file named `laravel.secret.env`. In this file, you must specify private parameters that are specific to you:
+In the `env` folder in the IIRMa project, create a file named `laravel.secret.env`. In this file, you must specify private parameters that are specific to you:
 
 ```env
 APP_KEY=<Any string>
@@ -50,7 +50,7 @@ MYSQL_PASSWORD=<Should match DB_PASSWORD set previously in laravel.secret.env>
 
 ### Step 4
 
-Now, run the following in a Terminal window in the `NetworkMap` folder:
+Now, run the following in a Terminal window in the `IIRMa` folder:
 
 ```bash
 # make local_step_4
@@ -60,7 +60,7 @@ This starts up Redis, MySQL, and the Laravel back-end instance. With the back en
 
 ### Step 5
 
-To seed the Laravel database, run the following in a Terminal window in the `NetworkMap` folder:
+To seed the Laravel database, run the following in a Terminal window in the `IIRMa` folder:
 
 ```bash
 # docker exec -it networkmap_networkmap-frontend_1 bash
@@ -88,7 +88,7 @@ NETWORKMAP_API_PASS=<Should match DEFAULT_API_PASSWORD set in laravel.secret.env
 
 ### Step 8
 
-Now it is time to bring WordPress online. To do that, run the following in a Terminal window in the `NetworkMap` folder:
+Now it is time to bring WordPress online. To do that, run the following in a Terminal window in the `IIRMa` folder:
 
 ```bash
 # make local_step_8
@@ -104,4 +104,4 @@ Lastly, to launch visualization, create a new page named "Explore". WordPress wi
 
 ## Testing the Install
 
-To test the install, go to the API admin interface [http://localhost:8080/admin](http://localhost:8080/admin) and use the CSV uploader to upload [these test CSVs](https://github.com/casefoundation/NetworkMap/tree/master/sample_data). After the CSV is loaded, go to [http://localhost/explore](http://localhost/explore) to view the visualization.
+To test the install, go to the API admin interface [http://localhost:8080/admin](http://localhost:8080/admin) and use the CSV uploader to upload [these test CSVs](https://github.com/casefoundation/IIRMa/tree/master/sample_data). After the CSV is loaded, go to [http://localhost/explore](http://localhost/explore) to view the visualization.

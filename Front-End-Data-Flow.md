@@ -1,1 +1,1 @@
-![Networkmap api to frontend](https://github.com/casefoundation/NetworkMap/blob/master/doc/frontend.png)
+![IIRMa api to frontend](https://github.com/casefoundation/IIRMa/blob/master/doc/frontend.png)

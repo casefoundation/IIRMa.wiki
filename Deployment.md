@@ -1,4 +1,4 @@
-The original instance of the Network Map runs on Amazon Web Service's Elastic Container Service. However the project's two codebases, the backend and frontend, could conceivably run on any infrastructure that supports:
+The original instance of IIRMa runs on Amazon Web Service's Elastic Container Service. However the project's two codebases, the backend and frontend, could conceivably run on any infrastructure that supports:
 
 * PHP 7
 * MySQL
