@@ -28,7 +28,10 @@ demonstrate growth and inspire action in this catalytic movement.
 
 We are appreciative of the resources and expertise provided by our
 advisors to build the initial product and their influence can be seen
-throughout IIRMa. We utilized elements of the CASE Smart Impact Capital,
-Impact Capital 101: Supply and Demand diagram to help illustrate the
-flow of capital between the supply and demand side actors. Check out the
-full video to learn more on capital flows within Impact Investing.
+throughout IIRMa. We utilized elements of the [CASE Smart Impact
+Capital, Impact Capital 101: Supply and Demand
+diagram](https://casesmartimpact.com/capital/check-out-smart-impact-capital/) to
+help illustrate the flow of capital between the supply and demand side
+actors. Check out the
+full [video](https://casesmartimpact.com/capital/check-out-smart-impact-capital/) to
+learn more on capital flows within Impact Investing.
