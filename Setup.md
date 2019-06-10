@@ -13,7 +13,7 @@ Open a Terminal window, and run the following:
 
 ```bash
 # git clone -r git@github.com:casefoundation/IIRMa.git
-# cd NetworkMap
+# cd IIRMa
 # make local_step_1
 ```
 ### Step 2
@@ -63,7 +63,7 @@ This starts up Redis, MySQL, and the Laravel back-end instance. With the back en
 To seed the Laravel database, run the following in a Terminal window in the `IIRMa` folder:
 
 ```bash
-# docker exec -it networkmap_networkmap-frontend_1 bash
+# docker exec -it iirma_networkmap-backend_1 bash
 ```
 
 Docker will now load you into a BASH shell inside the running Docker container. In that environment, run the following:
