@@ -1,7 +1,7 @@
 # Table of Contents
 
 1. [About](#about)
-1. [How to Use This (Non-technical)](How-To-Use-This)
+1. [How to Use IIRMa](How-To-Use-IIRMa)
 1. Technical Details
    1. [Overview](Technical-Overview)
    1. Getting Started
