@@ -15,7 +15,7 @@
       1. [Data Flow](Front-End-Data-Flow)
       1. [Caching](Front-End-Caching)
 
-# The origins of IIRMa
+# The Origins of IIRMa
 
 In 2017, The Case Foundation launched the Impact Investing Network Map,
 with data partners Impact Space and CrunchBase, to present the best

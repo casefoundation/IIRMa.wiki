@@ -52,50 +52,52 @@ partners' existing infrastructure.
 The terms below indicate the filtering criteria currently available in
 IIRMa's open source code:
 
--   Objectives: IIRMa incorporates the Social Impact Objectives,
-    Environmental Impact Objectives and Operational Impacts, as provided
-    by the [Global Impact Investing Network's (GIIN)
-    IRIS](https://iris.thegiin.org/) framework. You can find additional
-    details about each impact indicator respectively through the GIIN's
-    website: [Social Impact
-    Objectives](https://iris.thegiin.org/metric/4.0/OD6247), [Environmental
-    Impact Objectives](https://iris.thegiin.org/metric/4.0/OD4108) and
-     [Operational Impact](https://iris.thegiin.org/metrics).
+### Objectives
 
-> In order to capture a more robust range of social impact activity
-> identified as valuable by experts, you will find the following
-> amendments and additions to the Social Impact Objectives:
+IIRMa incorporates the Social Impact Objectives,
+Environmental Impact Objectives and Operational Impacts, as provided
+by the [Global Impact Investing Network's (GIIN)
+IRIS](https://iris.thegiin.org/) framework. You can find additional
+details about each impact indicator respectively through the GIIN's
+website: [Social Impact
+Objectives](https://iris.thegiin.org/metric/4.0/OD6247), [Environmental
+Impact Objectives](https://iris.thegiin.org/metric/4.0/OD4108) and
+ [Operational Impact](https://iris.thegiin.org/metrics).
+
+In order to capture a more robust range of social impact activity
+identified as valuable by experts, you will find the following
+amendments and additions to the Social Impact Objectives:
 
 -   We amended "Equality and empowerment" to include
     "minorities/previously excluded populations"
-
 -   We added "Women and girls" to the Social Impact Objectives list
-
 -   We added "Low income country" to the Social Impact Objectives --
     this qualification is determined by the geographic impact focus of a
     company or investor, and will only be applied for those entries that
     have indicated an impact geography within the countries identified
     by the World Bank as "low income."
 
-<!-- -->
+### Industry
 
--   Industry: To highlight the diverse makeup of social enterprises, we
-    have included a "traditional" menu of corporate industry categories.
-    IIRMa includes industries consistent with the list used in
-    the [GIIRS rating system](http://b-analytics.net/giirs-ratings/).
-    This industry classification may allow users that are less familiar
-    with the language of Impact Investing to more easily recognize
-    corporations by their common industry classification. We also hoped
-    to demonstrate the breadth of possibility for all corporations to
-    advance a social mission.
+To highlight the diverse makeup of social enterprises, we
+have included a "traditional" menu of corporate industry categories.
+IIRMa includes industries consistent with the list used in
+the [GIIRS rating system](http://b-analytics.net/giirs-ratings/).
+This industry classification may allow users that are less familiar
+with the language of Impact Investing to more easily recognize
+corporations by their common industry classification. We also hoped
+to demonstrate the breadth of possibility for all corporations to
+advance a social mission.
 
--   Certifications: We included a filter to highlight ratings and
-    certifications of various third-party intermediaries and ratings
-    systems. As companies and investors can opt to be evaluated by these
-    independent ratings agencies, the certifications allow for a certain
-    level of external quality and rigor with regard to a company's or an
-    investor's impact commitment, depending on the particular evaluation
-    and rating system.
+### Certifications
+
+We included a filter to highlight ratings and
+certifications of various third-party intermediaries and ratings
+systems. As companies and investors can opt to be evaluated by these
+independent ratings agencies, the certifications allow for a certain
+level of external quality and rigor with regard to a company's or an
+investor's impact commitment, depending on the particular evaluation
+and rating system.
 
 ## Transaction-Level Details
 
