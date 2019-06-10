@@ -5,21 +5,21 @@ features:
     connected through investment deals. A user can filter the data
     through categories or can click through the display to find more
     detail on the investment deals, including:
-    a.  The social, environmental, operational and geographic impact
+    -  The social, environmental, operational and geographic impact
         sought by the companies and investors
-    b.  The total dollar amount raised in each round of investment
-    c.  The investors that participated in each individual round of
+    -  The total dollar amount raised in each round of investment
+    -  The investors that participated in each individual round of
         investment
-    d.  Basic details of the deal structures
+    -  Basic details of the deal structures
 
 The Insights section includes a series of
 
 2.  charts and graphs displaying simple analysis of an aggregated view
     of the data set, for example:
-    e.  The prevalence of social, environmental and operational impact
+    -  The prevalence of social, environmental and operational impact
         objectives among investors and entrepreneurs;
-    f.  The different geographic focal points of impact; and
-    g.  The rate of reporting along each datapoint, among others.
+    -  The different geographic focal points of impact; and
+    -  The rate of reporting along each datapoint, among others.
 
 ## Bringing Data to Life
 
