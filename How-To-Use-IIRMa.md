@@ -1,4 +1,4 @@
-The Impact Investing Relationship Mapper (IIRMa) consists of two main
+The Impact Investment Relationship Matrix (IIRMa) consists of two main
 features:
 
 1.  A relationship-centric display, showing companies and investors
