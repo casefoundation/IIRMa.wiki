@@ -104,4 +104,26 @@ Lastly, to launch visualization, create a new page named "Explore". WordPress wi
 
 ## Testing the Install
 
+### Test Dataset
+
 To test the install, go to the API admin interface [http://localhost:8080/admin](http://localhost:8080/admin) and use the CSV uploader to upload [these test CSVs](https://github.com/casefoundation/IIRMa/tree/master/sample_data). After the CSV is loaded, go to [http://localhost/explore](http://localhost/explore) to view the visualization.
+
+### API Datasets
+
+#### ImpactSpace
+
+If you have an ImpactSpace API key, you may fetch your first batch of data from their API, by executing the following:
+
+```bash
+# docker exec -it iirma_networkmap-backend_1 bash
+# php artisan impactspace:analyze
+```
+
+#### Crunchbase
+
+If you have a Crunchbase API key, you may fetch your first batch of data from their API, by executing the following:
+
+```bash
+# docker exec -it iirma_networkmap-backend_1 bash
+# php artisan crunchbase:analyze
+```
