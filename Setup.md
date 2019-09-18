@@ -16,9 +16,12 @@ Open a Terminal window, and run the following:
 # cd IIRMa
 # make local_step_1
 ```
+
+This checks out the map code, builds the basic components and starts up the Neo4j database. 
+
 ### Step 2
 
-This checks out the map code, builds the basic components and starts up the Neo4j database. Now open [http://localhost:7474/](http://localhost:7474) and log into Neo4j with the default username and password neo4j/neo4j. The next screen will ask you to set a new password. Set any password here, but make sure to remember it for the next step.
+Now open [http://localhost:7474/](http://localhost:7474) and log into Neo4j with the default username and password neo4j/neo4j. The next screen will ask you to set a new password. Set any password here, but make sure to remember it for the next step.
 
 ### Step 3
 
