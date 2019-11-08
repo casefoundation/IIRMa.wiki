@@ -12,7 +12,7 @@ To setup IIRMa on a local machine, you will need the following installed on your
 Open a Terminal window, and run the following:
 
 ```bash
-# git clone -r git@github.com:casefoundation/IIRMa.git
+# git clone --recurse-submodules git@github.com:casefoundation/IIRMa.git
 # cd IIRMa
 # make local_step_1
 ```
@@ -28,7 +28,7 @@ Now open [http://localhost:7474/](http://localhost:7474) and log into Neo4j with
 In the `env` folder in the IIRMa project, create a file named `laravel.secret.env`. In this file, you must specify private parameters that are specific to you:
 
 ```env
-APP_KEY=<Any string>
+APP_KEY=<Random 32 character length string>
 CRUNCHBASE_KEY=<Optional>
 IMPACTSPACE_KEY=<Optional>
 MAIL_DRIVER=smtp
